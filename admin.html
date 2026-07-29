@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medkit Admin Panel</title>
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="admin-shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <i class="fas fa-clinic-medical"></i>
+                <div>
+                    <h2>Medkit</h2>
+                    <p>Admin Panel</p>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a class="active" href="#"><i class="fas fa-th-large"></i> Dashboard</a>
+                <a href="#"><i class="fas fa-box-open"></i> Products</a>
+                <a href="#"><i class="fas fa-clipboard-list"></i> Orders</a>
+                <a href="#"><i class="fas fa-users"></i> Customers</a>
+                <a href="#"><i class="fas fa-chart-bar"></i> Reports</a>
+                <a href="index.html"><i class="fas fa-home"></i> Go to Store</a>
+            </nav>
+        </aside>
+
+        <main class="main-panel">
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">Overview</p>
+                    <h1>Welcome back, Admin</h1>
+                </div>
+                <div class="topbar-actions">
+                    <button class="ghost-btn"><i class="fas fa-bell"></i></button>
+                    <button class="primary-btn">+ Add Product</button>
+                </div>
+            </header>
+
+            <section class="stats-grid">
+                <article class="stat-card accent-green">
+                    <div>
+                        <p>Total Sales</p>
+                        <h3>₹ 2,48,500</h3>
+                    </div>
+                    <i class="fas fa-money-bill-wave"></i>
+                </article>
+                <article class="stat-card accent-blue">
+                    <div>
+                        <p>Orders</p>
+                        <h3>184</h3>
+                    </div>
+                    <i class="fas fa-shopping-bag"></i>
+                </article>
+                <article class="stat-card accent-orange">
+                    <div>
+                        <p>Customers</p>
+                        <h3>1,230</h3>
+                    </div>
+                    <i class="fas fa-users"></i>
+                </article>
+                <article class="stat-card accent-red">
+                    <div>
+                        <p>Low Stock</p>
+                        <h3>12 Items</h3>
+                    </div>
+                    <i class="fas fa-exclamation-triangle"></i>
+                </article>
+            </section>
+
+            <section class="content-grid">
+                <article class="panel">
+                    <div class="panel-header">
+                        <h2>Recent Orders</h2>
+                        <a href="#">View all</a>
+                    </div>
+                    <ul class="order-list">
+                        <li>
+                            <span>Paracetamol Tablets</span>
+                            <strong>₹ 180</strong>
+                        </li>
+                        <li>
+                            <span>Digital Thermometer</span>
+                            <strong>₹ 1,580</strong>
+                        </li>
+                        <li>
+                            <span>Vitamin C Capsules</span>
+                            <strong>₹ 324</strong>
+                        </li>
+                        <li>
+                            <span>Ashwagandha</span>
+                            <strong>₹ 150</strong>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="panel">
+                    <div class="panel-header">
+                        <h2>Quick Actions</h2>
+                    </div>
+                    <div class="action-buttons">
+                        <button><i class="fas fa-plus"></i> Add Product</button>
+                        <button><i class="fas fa-tag"></i> Create Offer</button>
+                        <button><i class="fas fa-truck"></i> Manage Delivery</button>
+                        <button><i class="fas fa-file-alt"></i> Generate Report</button>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+    
+</body>
+</html>
